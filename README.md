@@ -5,7 +5,7 @@
 
 จัดทำโดย Narawit Luekhajon
 
-![หน้าแรกของเว็บ](docs/screenshots/home.png)
+![หน้าแรกของเว็บ](docs/screenshots/homepage.png)
 
 ---
 
